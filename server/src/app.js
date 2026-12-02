@@ -12,7 +12,7 @@ app.use(cors({
     origin: [
         'http://localhost:5173',
         'https://url-shortner-pi-orpin.vercel.app',
-        'https://ravifirst.in/'
+        'https://ravifirst.in'
     ],
     methods: ['GET', 'POST', 'DELETE'], // Allowed HTTP methods
     allowedHeaders: ['Content-Type', 'Authorization'], // Allowed headers
